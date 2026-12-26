@@ -1,0 +1,10 @@
+{
+  "name": "vestra-fashion-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VESTRA — next-generation interactive fashion commerce platform (static single-page site, zero build)",
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 .",
+    "start": "npx --yes serve -l 3000 ."
+  }
+}
